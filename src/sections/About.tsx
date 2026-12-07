@@ -87,7 +87,7 @@ export default function About() {
             >
               <img
                 src="/images/portrait.jpg"
-                alt="Awfi Muhammad at Google I/O Extended Bandung"
+                alt="Awfi Muhammad"
                 className="w-full h-full object-cover object-center"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#0a0a0a] via-transparent to-transparent opacity-60" />

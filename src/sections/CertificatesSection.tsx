@@ -21,7 +21,7 @@ export default function CertificatesSection() {
             </div>
             <SectionHeading>Certificates.</SectionHeading>
             <p className="text-[#8e8e93] text-sm md:text-base mt-3 font-light leading-relaxed">
-              Verified certifications, courses, and industry event participations. Switch views or click cards to inspect.
+              Verified certifications and completed technical courses. Switch views or click cards to inspect.
             </p>
           </div>
 

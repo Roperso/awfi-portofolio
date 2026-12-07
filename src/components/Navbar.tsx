@@ -4,11 +4,11 @@ import PillNav from '@/components/PillNav';
 
 export default function Navbar() {
   const location = useLocation();
-  const [activeHref, setActiveHref] = useState('#work');
+  const [activeHref, setActiveHref] = useState('#about');
 
   const navItems = [
-    { label: 'Portfolio', href: '#work' },
     { label: 'About', href: '#about' },
+    { label: 'Portfolio', href: '#work' },
     { label: 'Services', href: '#services' },
     { label: 'Tech', href: '#technologies' },
     { label: 'Certificates', href: '#certificates' },

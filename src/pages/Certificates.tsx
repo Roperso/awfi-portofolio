@@ -34,7 +34,7 @@ export default function Certificates() {
           <div className="max-w-2xl">
             <div className="flex items-center gap-2 mb-3">
               <span className="w-2 h-2 rounded-full bg-primary"></span>
-              <span className="t-label text-primary">Credentials & Events</span>
+              <span className="t-label text-primary">Credentials & Certifications</span>
             </div>
             <motion.h1
               initial={{ opacity: 0, y: 20 }}
@@ -51,7 +51,7 @@ export default function Certificates() {
               transition={{ duration: 0.6, delay: 0.1 }}
               className="text-[#8e8e93] text-base md:text-lg mt-4 font-light leading-relaxed"
             >
-              A collection of certifications, seminars, and professional learning experiences.
+              A collection of verified certifications and completed technical courses.
             </motion.p>
           </div>
 

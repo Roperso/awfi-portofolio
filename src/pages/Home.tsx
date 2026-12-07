@@ -10,8 +10,8 @@ export default function Home() {
   return (
     <main>
       <Hero />
-      <SelectedWork />
       <About />
+      <SelectedWork />
       <Services />
       <Technologies />
       <CertificatesSection />
