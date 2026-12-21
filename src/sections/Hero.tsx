@@ -90,7 +90,9 @@ export default function Hero() {
             Explore <ArrowRight size={15} />
           </a>
           <a
-            href="/cv.pdf"
+            href="https://drive.google.com/file/d/1PzxfcSmKR-WbV-M9zjsaDmwvRV4UDSue/view?usp=sharing"
+            target="_blank"
+            rel="noopener noreferrer"
             className="border border-[#242424] hover:border-[#8e8e93]/50 text-[#f5f5f5] hover:bg-[#121212] font-medium text-[13px] px-6 py-3 rounded-lg transition-all flex items-center gap-2"
           >
             Download CV <Download size={15} />
