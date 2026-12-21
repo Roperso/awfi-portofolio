@@ -175,6 +175,7 @@ export const projects: Project[] = [
     status: 'Ongoing',
     featured: false,
     image: '/images/graphic-design.jpg',
+    demoUrl: 'https://drive.google.com/drive/folders/15qpX8NCpyiuaARntXpbpXWHLjMJ9Z_Uy?usp=drive_link',
     role: 'Freelance Graphic Designer & Visual Artist',
     overview:
       'Curated portfolio of commercial graphic design deliverables including modern digital posters, YouTube high-CTR thumbnail packages, brand identity guidelines, and promotional marketing collateral.',
