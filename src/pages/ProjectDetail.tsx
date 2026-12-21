@@ -53,7 +53,13 @@ export default function ProjectDetail() {
             </span>
           )}
           {project.status && (
-            <span className="text-xs font-mono text-green-400 bg-green-500/10 border border-green-500/20 px-3 py-1 rounded-md">
+            <span
+              className={`text-xs font-mono px-3 py-1 rounded-md border ${
+                project.status === 'In Development'
+                  ? 'text-amber-400 bg-amber-500/10 border-amber-500/20'
+                  : 'text-green-400 bg-green-500/10 border-green-500/20'
+              }`}
+            >
               {project.status}
             </span>
           )}

@@ -25,24 +25,27 @@ export interface Project {
 export const projects: Project[] = [
   {
     slug: 'game-rpg-3d',
-    title: 'Game RPG 3D — Turn-Based Combat',
+    title: '3D Turn-Based Elemental RPG - Adaptive Enemy AI (In Development)',
     category: 'Unity / Game Development',
     description:
-      'A 3D RPG game featuring turn-based combat, elemental interactions, skills, mana, reward systems, and character build mechanics.',
+      'A 3D turn-based tactical RPG built in Unity as my undergraduate thesis project, focusing on elemental combat mechanics and adaptive enemy behavior using Utility AI compared against Finite State Machines (FSM). Currently in active development, with ongoing playtesting and combat balancing across simulated scenarios.',
     technologies: ['Unity', 'C#', 'Blender', 'Shader Graph'],
     year: '2026',
-    status: 'Completed',
+    status: 'In Development',
     featured: true,
-    image: '/images/rpg-game.jpg',
+    image: '/images/rpg-thesis-preview.png',
     role: 'Lead Game Programmer & Technical Designer',
     overview:
-      'Developed an immersive turn-based RPG tactical combat system built in Unity using C#. The game implements state machines for turn sequencing, dynamic status effects, elemental synergy matrices, character progression trees, and visual particle feedback for abilities.',
+      'An undergraduate thesis project developing an immersive 3D turn-based tactical RPG in Unity. The project focuses on elemental combat mechanics and adaptive enemy behavior, comparing Utility AI against Finite State Machines (FSM) across repeated simulated combat scenarios.',
     features: [
       'Turn-based tactical combat loop with initiative queue ordering',
-      'Dynamic elemental affinity system (Fire, Water, Arcane, Void) affecting damage multipliers',
+      'Dynamic elemental affinity system affecting damage multipliers and combat decisions',
+      'Adaptive enemy behavior using Utility AI with configurable utility curves',
+      'Finite State Machine implementation for comparative AI behavior analysis',
       'Skill cooldowns, mana resource management, and multi-target ability casting',
-      'Stat-scaling equipment and customizable character passive build mechanics',
-      'Custom camera staging and VFX particle shaders for critical attacks',
+      'Stat-scaling equipment and character passive build mechanics',
+      'Custom combat presentation and VFX feedback for abilities',
+      'Simulation-based playtesting for combat balance and AI performance comparison',
     ],
     challenges: [
       'Managing turn synchronization and state transitions across multiple entities simultaneously',
