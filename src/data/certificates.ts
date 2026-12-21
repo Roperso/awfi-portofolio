@@ -65,4 +65,14 @@ export const certificates: Certificate[] = [
     verificationUrl: 'https://agunacourse.com/cek-sertifikat',
     description: 'Completed foundational training on virtual machine concepts, virtualization architecture, guest OS provisioning, and system management.',
   },
+  {
+    id: 'cisco-ethical-hacker',
+    title: 'Cisco Networking Academy — Ethical Hacker',
+    issuer: 'Cisco Networking Academy',
+    year: '2026',
+    category: 'Course / Certification',
+    image: '/images/cert-cisco-ethical-hacker.jpg',
+    certificateId: 'c2f2dd46-1199-402f-9a74-a15ef48bc20e',
+    description: 'Completed training in ethical hacking fundamentals, penetration testing methodologies, vulnerability assessment, and defensive cybersecurity practices.',
+  },
 ];
